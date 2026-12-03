@@ -1,0 +1,14 @@
+{
+  "name": "vermilion-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js tests/mail.test.js tests/account.test.js",
+    "telegram": "node server/telegram-setup.js",
+    "restore": "node server/restore.js",
+    "online": "node server/online.js"
+  }
+}
