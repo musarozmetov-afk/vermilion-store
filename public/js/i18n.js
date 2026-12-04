@@ -95,9 +95,9 @@ const D = {
   footHint: ['Встаньте на лист бумаги и измерьте расстояние от пятки до самого длинного пальца.', 'Stand on paper and measure from heel to longest toe.', 'Кагазга туруп, согончоктон эң узун манжага чейин өлчөңүз.'],
   lookTitle: ['Соберите образ', 'Complete the look', 'Образ чогултуңуз'], lookSub: ['Мы подобрали вещи, которые носят вместе. Уберите лишнее и добавьте всё разом.', 'Pieces that work together. Untick what you do not need and add the rest at once.', 'Чогуу кийиле турган буюмдарды тандадык.'],
   lookAdd: ['Добавить образ в корзину', 'Add the look to bag', 'Образды себетке кошуу'], lookAdded: ['Образ добавлен в корзину', 'Look added to your bag', 'Образ себетке кошулду'],
-  demoBar: ['Демо-версия: товары примерные, заказы и оплата ненастоящие.', 'Demo: sample products, orders and payments are not real.', 'Демо-версия: буюмдар үлгү катары, буйрутма жана төлөм чыныгы эмес.'],
-  demoPrivacy: ['Это демонстрационная версия. Всё, что вы вводите, остаётся только в вашем браузере и никуда не отправляется. Пароль не сохраняется. Стереть данные можно, очистив данные сайта в браузере.', 'This is a demo. Everything you enter stays in your browser and is never sent anywhere. Passwords are not stored.', 'Бул демо-версия. Жазган маалыматыңыз браузериңизде гана калат, эч жакка жөнөтүлбөйт. Сырсөз сакталбайт.'],
-  e_demo: ['В демо-версии это не работает: здесь нет сервера', 'Not available in the demo: there is no server here', 'Демо-версияда бул иштебейт: сервер жок'],
+  demoBar: ['Товары примерные, заказы и оплата ненастоящие.', 'Sample products: orders and payments are not real.', 'Буюмдар үлгү катары, буйрутма жана төлөм чыныгы эмес.'],
+  demoPrivacy: ['Всё, что вы вводите, остаётся только в вашем браузере и никуда не отправляется. Пароль не сохраняется. Стереть данные можно, очистив данные сайта в браузере.', 'Everything you enter stays in your browser and is never sent anywhere. Passwords are not stored.', 'Жазган маалыматыңыз браузериңизде гана калат, эч жакка жөнөтүлбөйт. Сырсөз сакталбайт.'],
+  e_demo: ['Сейчас это недоступно: здесь нет сервера', 'Not available: there is no server here', 'Азыр бул иштебейт: сервер жок'],
 };
 let index = 0;
 export const setLang = (l) => { index = Math.max(0, Object.keys(LANGS).indexOf(l)); };
